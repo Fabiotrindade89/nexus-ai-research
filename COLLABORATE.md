@@ -8,6 +8,26 @@ NEXUS welcomes independent criticism and research collaboration. The implementat
 3. Design tests for decision consistency, calibration, invalid responses and delayed signals.
 4. Suggest fault-injection and recovery tests for a mobile paper-trading research system.
 
+## Start with a concrete contribution
+
+| Public research task | Suggested contribution |
+| --- | --- |
+| [#1 — Fair portfolio comparison](https://github.com/Fabiotrindade89/nexus-ai-research/issues/1) | A proposed evaluation design separating exposure, downtime and decision quality. |
+| [#2 — Uncertainty and incremental value](https://github.com/Fabiotrindade89/nexus-ai-research/issues/2) | An analysis plan with assumptions, uncertainty estimates and minimum evidence requirements. |
+| [#3 — AI reliability and calibration](https://github.com/Fabiotrindade89/nexus-ai-research/issues/3) | A black-box test plan covering consistency, abstentions, invalid responses and latency. |
+
+A short methodological critique is a useful first contribution. No private implementation access is necessary.
+
+When commenting on a research task, consider including:
+
+- The specific research question.
+- Your proposed method and its assumptions.
+- The minimum public evidence required to evaluate it.
+- Potential failure modes or limitations.
+- Relevant public references, if available.
+
+No financial advantage has been established. Negative findings and critiques of the proposed protocol are welcome.
+
 ## How to get involved
 Open a GitHub Discussion describing your background or interest, the question you want to explore, a proposed method and what public evidence would be sufficient. Use Issues for concrete documentation problems or proposed research tasks.
 
