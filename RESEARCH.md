@@ -16,3 +16,11 @@ Does contextual AI interpretation add net-of-cost value to a deterministic quant
 This is simulated research; market fills and costs are assumptions, not evidence of live execution quality. Model confidence is uncalibrated unless independently validated. A 30-day observation is preliminary, not proof of durable alpha.
 
 Detailed implementations, prompts and strategy parameters are proprietary and not disclosed here.
+
+## Research decision — 7 December 2026
+
+The G1a evaluation of the experimental 2.3 analyst failed its safety gate. The revised 2.4/A1 verifier detected all seven known defects but only 14 of 33 individual critical defects on a fresh sealed adversarial set, with two false-positive critical flags among 30 clean responses. These are reported internal evaluation results, not a population-wide estimate.
+
+The experiment was closed without promoting either candidate. The selected future direction is typed facts, deterministic comparisons, controlled templates and fail-closed behavior. This is an engineering decision, not a demonstration that deterministic explanations outperform raw data or other AI systems. The planned A/B/C comparison was not executed. Future independent AI shadow evaluation remains suspended, not ruled out.
+
+The operational adviser remains unchanged in model and prompt, except for improved availability diagnostics in PAPER 1.2.0. Its incremental value has not been established.
