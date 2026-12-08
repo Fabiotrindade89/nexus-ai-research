@@ -51,6 +51,12 @@ Start with [Collaboration](COLLABORATE.md) or [GitHub Discussions](https://githu
 | [Security](SECURITY.md) | Responsible reporting |
 | [Copyright](COPYRIGHT.md) | Rights and access boundaries |
 
+## Related research — Project EVE
+
+Anthropic's Frontier Red Team, [Project EVE: Claude plays MMORPGs](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) (6 November 2026), provides a relevant external study of agentic trading in a simulated virtual economy. Agents were more successful at capturing existing spreads than forecasting price direction; even Fable 5 made a profit in only about half of its directional-trading runs. The authors also observed substantial capital deployment and slow adaptation to some changes in market rules.
+
+For NEXUS, these findings motivate independent quantitative controls, explicit exposure limits, net-of-cost comparisons and separate evaluation of AI advice versus execution. They are research considerations, not new experimental results or changes to the current protocol. EVE's order replay cannot model market responses to agent orders, and its virtual goods market is less efficient than real exchanges. The study does not establish a transferable trading edge, validate NEXUS performance, or justify live deployment.
+
 ## Scope and limitations
 
 This repository is a public research showcase, not an open-source software distribution. No implementation, executable, proprietary strategy parameters or private data are provided. Simulated results do not establish achievable live returns. NEXUS does not execute real-money trades in its current research configuration.
