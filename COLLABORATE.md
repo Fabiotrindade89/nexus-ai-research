@@ -3,18 +3,22 @@
 NEXUS welcomes independent criticism and research collaboration. The implementation is proprietary; useful contributions need not require access to it.
 
 ## Open research problems
-1. Design an evaluation protocol that separates AI timing value from cash exposure and provider downtime.
-2. Propose statistically sound uncertainty estimates for serially dependent portfolio returns and small samples.
-3. Design tests for decision consistency, calibration, invalid responses and delayed signals.
-4. Suggest fault-injection and recovery tests for a mobile paper-trading research system.
+Edge First 1.2 prioritizes research design before new strategy implementation. Only the existing PAPER observation phase is active.
+
+1. Design fair comparisons of dynamic and fixed exposure, including an exposure-matched diagnostic benchmark.
+2. Propose economically meaningful risk superiority and net-return non-inferiority criteria, with power estimates robust to serial dependence.
+3. Assess data quality, leakage, walk-forward designs and genuinely independent confirmation for simple exposure timing.
+4. Suggest implementation-fidelity, fault-injection and recovery tests for a mobile paper-trading research system.
+
+AI reliability and incremental value remain secondary research topics, not the current development priority.
 
 ## Start with a concrete contribution
 
 | Public research task | Suggested contribution |
 | --- | --- |
 | [#1 — Fair portfolio comparison](https://github.com/Fabiotrindade89/nexus-ai-research/issues/1) | A proposed evaluation design separating exposure, downtime and decision quality. |
-| [#2 — Uncertainty and incremental value](https://github.com/Fabiotrindade89/nexus-ai-research/issues/2) | An analysis plan with assumptions, uncertainty estimates and minimum evidence requirements. |
-| [#3 — AI reliability and calibration](https://github.com/Fabiotrindade89/nexus-ai-research/issues/3) | A black-box test plan covering consistency, abstentions, invalid responses and latency. |
+| [#2 — Uncertainty and incremental value](https://github.com/Fabiotrindade89/nexus-ai-research/issues/2) | An analysis plan with assumptions, joint risk/return criteria, power and minimum evidence requirements. |
+| [#3 — AI reliability and calibration](https://github.com/Fabiotrindade89/nexus-ai-research/issues/3) | A secondary AI research topic; not an active implementation task. |
 
 A short methodological critique is a useful first contribution. No private implementation access is necessary.
 
