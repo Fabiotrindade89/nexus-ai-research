@@ -1,9 +1,22 @@
 # Research methodology
 
-## Research question
-Does contextual AI interpretation add net-of-cost value to a deterministic quantitative trading strategy, after accounting for risk, exposure, execution latency and provider failures?
+## Primary research question — Edge First 1.2 (8 December 2026)
+Can a simple dynamic BTC/EUR spot exposure rule reduce risk without materially sacrificing net returns relative to a transparent fixed-exposure benchmark? This is a proposed new strategy, not a validated improvement or a repair of the current intraday engine.
 
-## Proposed protocol
+## Proposed evaluation principles
+- Treat previously explored historical data as development; walk-forward analysis within it is exploratory, not independent confirmation.
+- Define an executable fixed-exposure benchmark ex ante and a diagnostic constant-exposure benchmark matched to realized average candidate exposure in the test window. Pre-register the exposure calculation and costs; the latter benchmark is an attribution device, not an ex-ante executable strategy.
+- Require joint evidence of risk superiority and net-return non-inferiority. Sharpe and maximum drawdown are complementary, not equivalent substitutes.
+- Set economically justified thresholds, sample requirements and dependence-aware uncertainty methods before confirmatory testing. Both gates require a power assessment. Do not weaken criteria after seeing results.
+- Protect reserved data and require separate authorization before use. If power or independence is inadequate, report inconclusive or stop.
+- Validate implementation fidelity and operational robustness separately from financial superiority; PAPER cannot prove real exchange execution quality.
+
+E0 is the only active phase. No new experiments or implementation are authorized by this document. See [roadmap](ROADMAP.md).
+
+## Previous research question — AI contribution (secondary)
+Does contextual AI interpretation add net-of-cost value to a deterministic quantitative trading strategy, after accounting for risk, exposure, execution latency and provider failures? This remains an unproven secondary research question.
+
+## Existing evaluation safeguards
 - Freeze the production model, prompt version, risk rules and strategy during each evaluation cohort.
 - Record a common evaluation boundary and starting equity, positions and cash; preserve the commissioning history without attributing provider downtime to decision skill.
 - Use only information available at decision time and simulated prices observed after eligible decisions. Reject stale, invalid or unavailable responses.
