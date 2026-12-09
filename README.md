@@ -1,5 +1,7 @@
 # NEXUS — Edge First Quantitative Research
 
+*A [Trinverge Labs](https://github.com/trinverge-labs) project.*
+
 **Independent research · Paper trading only · Proprietary core**
 
 NEXUS investigates whether a simple, dynamically managed spot-market exposure can reduce risk without materially sacrificing net returns relative to transparent benchmarks. The Edge First 1.2 research direction was agreed on 8 December 2026. AI is optional and its incremental value remains unproven.
